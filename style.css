@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(120deg, #f4f4f9, #eaeaff); /* nền đẹp hơn */
+    color: #333;
+}
+
+header {
+    text-align: center;
+    background: #6c63ff;
+    color: white;
+    padding: 30px 15px; /* tăng padding */
+    border-bottom: 5px solid #4a47a3; /* viền trang trí */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2rem; /* to hơn 1 chút */
+    letter-spacing: 1px;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+.book {
+    display: flex;
+    background: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease; /* hiệu ứng hover */
+}
+
+.book:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.book img {
+    width: 130px;
+    height: auto;
+    border-radius: 8px;
+    margin-right: 25px;
+}
+
+.book h2 {
+    margin: 0;
+    color: #6c63ff;
+    font-size: 1.4rem;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #eee;
+    margin-top: 30px;
+    font-size: 14px;
+    border-top: 2px solid #ccc;
+}
